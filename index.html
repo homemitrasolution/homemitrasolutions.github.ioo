@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HomeMitra Solutions | Home Deep Cleaning & Pest Control - Pune & Mumbai</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-emerald-700 text-white sticky top-0 z-50 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <div>
+        <h1 class="text-xl font-bold tracking-tight">HomeMitra Solutions</h1>
+        <p class="text-xs text-emerald-100">Pune & Mumbai's Trusted Home Care</p>
+      </div>
+      <a href="#booking" class="bg-white text-emerald-800 font-semibold px-4 py-2 rounded-lg text-sm shadow hover:bg-emerald-50 transition">
+        Book Now
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-emerald-800 via-emerald-700 to-teal-700 text-white py-12 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="inline-block bg-emerald-900/60 text-emerald-100 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+        100% Safe & Eco-Friendly Chemicals • Trained Staff
+      </span>
+      <h2 class="text-3xl md:text-4xl font-extrabold leading-tight mb-4">
+        Sparkling Clean Homes & Pest-Free Living in Pune & Mumbai
+      </h2>
+      <p class="text-emerald-100 text-base md:text-lg mb-6 max-w-2xl mx-auto">
+        Professional Full Home Deep Cleaning, Sofa Shampooing, Kitchen & Bathroom Sanitization, and Odorless Pest Control at honest prices.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-3">
+        <a href="#booking" class="bg-amber-400 text-gray-900 font-bold px-6 py-3 rounded-xl shadow-lg hover:bg-amber-300 transition">
+          Get Instant Free Quote
+        </a>
+        <a href="#services" class="bg-emerald-900/50 border border-emerald-400 text-white font-semibold px-6 py-3 rounded-xl hover:bg-emerald-900 transition">
+          View Service Packages
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="text-center mb-8">
+      <h3 class="text-2xl font-bold text-gray-900">Our Popular Services</h3>
+      <p class="text-gray-600 text-sm mt-1">Transparent pricing with zero hidden charges</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Service 1 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded">Best Seller</span>
+          <h4 class="text-xl font-bold mt-3 text-gray-900">Full Home Deep Cleaning</h4>
+          <p class="text-sm text-gray-600 mt-2">Complete floor scrubbing, cobweb removal, window tracks, fans, cupboards, kitchen & bathroom deep cleaning.</p>
+          <ul class="text-sm text-gray-700 mt-4 space-y-1.5">
+            <li>• 1 BHK: <strong>₹2,999</strong> onwards</li>
+            <li>• 2 BHK: <strong>₹3,999</strong> onwards</li>
+            <li>• 3 BHK: <strong>₹4,999</strong> onwards</li>
+          </ul>
+        </div>
+        <button onclick="selectService('Full Home Deep Cleaning')" class="mt-6 w-full bg-emerald-600 text-white font-semibold py-2.5 rounded-xl hover:bg-emerald-700 transition">
+          Book Deep Cleaning
+        </button>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded">Quick Refresh</span>
+          <h4 class="text-xl font-bold mt-3 text-gray-900">Kitchen, Bathroom & Sofa</h4>
+          <p class="text-sm text-gray-600 mt-2">Tough oil & grease removal, bathroom hard-water stain descaling, and dry-vacuum + wet sofa shampooing.</p>
+          <ul class="text-sm text-gray-700 mt-4 space-y-1.5">
+            <li>• Bathroom Deep Clean: <strong>₹449</strong> / unit</li>
+            <li>• Kitchen Deep Clean: <strong>₹999</strong> onwards</li>
+            <li>• Sofa Shampooing: <strong>₹249</strong> / seat</li>
+          </ul>
+        </div>
+        <button onclick="selectService('Kitchen, Bathroom & Sofa Cleaning')" class="mt-6 w-full bg-emerald-600 text-white font-semibold py-2.5 rounded-xl hover:bg-emerald-700 transition">
+          Book Room / Sofa Clean
+        </button>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded">Odorless Gel</span>
+          <h4 class="text-xl font-bold mt-3 text-gray-900">Complete Pest Control</h4>
+          <p class="text-sm text-gray-600 mt-2">Safe herbal & odorless gel treatment for cockroaches, ants, bed bugs, termites, and rodents—no need to empty kitchen!</p>
+          <ul class="text-sm text-gray-700 mt-4 space-y-1.5">
+            <li>• Cockroach & Ant Gel: <strong>₹799</strong> onwards</li>
+            <li>• Bed Bug Treatment: <strong>₹1,199</strong> onwards</li>
+            <li>• Termite Proofing: <strong>₹2,499</strong> onwards</li>
+          </ul>
+        </div>
+        <button onclick="selectService('Complete Pest Control')" class="mt-6 w-full bg-emerald-600 text-white font-semibold py-2.5 rounded-xl hover:bg-emerald-700 transition">
+          Book Pest Control
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form Section -->
+  <section id="booking" class="bg-emerald-50 py-12 px-4 border-t border-emerald-100">
+    <div class="max-w-xl mx-auto bg-white rounded-2xl shadow-md p-6 md:p-8">
+      <h3 class="text-2xl font-bold text-gray-900 text-center">Book Your Service</h3>
+      <p class="text-sm text-gray-600 text-center mt-1 mb-6">Fill your details below—our team will confirm within 15 minutes.</p>
+
+      <form id="bookingForm" class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+          <input type="text" id="custName" required placeholder="e.g. Rahul Kulkarni" class="w-full border border-gray-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Mobile / WhatsApp Number *</label>
+            <input type="tel" id="custPhone" required placeholder="10-digit mobile number" class="w-full border border-gray-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">City *</label>
+            <select id="custCity" class="w-full border border-gray-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-emerald-600">
+              <option value="Pune">Pune</option>
+              <option value="Mumbai">Mumbai</option>
+              <option value="Lonavala">Lonavala</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Select Service *</label>
+            <select id="custService" class="w-full border border-gray-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-emerald-600">
+              <option value="Full Home Deep Cleaning">Full Home Deep Cleaning</option>
+              <option value="Kitchen, Bathroom & Sofa Cleaning">Kitchen, Bathroom & Sofa Cleaning</option>
+              <option value="Complete Pest Control">Complete Pest Control</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Preferred Date *</label>
+            <input type="date" id="custDate" required class="w-full border border-gray-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Area / Society Address *</label>
+          <input type="text" id="custAddress" required placeholder="e.g. Wakad, Pune or Andheri West, Mumbai" class="w-full border border-gray-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        </div>
+
+        <button type="submit" class="w-full bg-emerald-700 text-white font-bold py-3 rounded-xl shadow hover:bg-emerald-800 transition">
+          Confirm Booking Request
+        </button>
+      </form>
+
+      <div id="bookingSuccess" class="hidden mt-4 p-4 bg-emerald-100 border border-emerald-300 text-emerald-900 rounded-xl text-sm text-center">
+        Thank you! Your booking request has been saved. Our HomeMitra team will call you shortly.
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Owner Admin Toggle -->
+  <footer class="bg-gray-900 text-gray-400 py-8 px-4 text-center text-sm">
+    <p class="text-white font-semibold text-base">HomeMitra Solutions</p>
+    <p class="mt-1">Serving Pune, Mumbai & Lonavala • Email: homemitrasolutions@gmail.com</p>
+    <p class="mt-2 text-xs text-gray-500">© 2026 HomeMitra Solutions. All rights reserved.</p>
+    <button onclick="toggleAdmin()" class="mt-4 text-xs text-emerald-400 underline hover:text-emerald-300">
+      Owner Admin Panel
+    </button>
+  </footer>
+
+  <!-- Private Admin Panel Modal -->
+  <div id="adminPanel" class="hidden fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 max-h-[85vh] overflow-y-auto shadow-2xl">
+      <div class="flex justify-between items-center border-b pb-3 mb-4">
+        <h4 class="text-lg font-bold text-emerald-800">HomeMitra Owner Dashboard</h4>
+        <button onclick="toggleAdmin()" class="text-gray-500 hover:text-gray-800 font-bold text-lg">✕</button>
+      </div>
+      <p class="text-xs text-gray-500 mb-3">Recent customer bookings saved on this device:</p>
+      <div id="bookingsList" class="space-y-3 text-sm"></div>
+    </div>
+  </div>
+
+  <script>
+    function selectService(serviceName) {
+      document.getElementById('custService').value = serviceName;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const booking = {
+        id: 'HM-' + Math.floor(1000 + Math.random() * 9000),
+        name: document.getElementById('custName').value,
+        phone: document.getElementById('custPhone').value,
+        city: document.getElementById('custCity').value,
+        service: document.getElementById('custService').value,
+        date: document.getElementById('custDate').value,
+        address: document.getElementById('custAddress').value,
+        status: 'Pending'
+      };
+      const existing = JSON.parse(localStorage.getItem('hm_bookings') || '[]');
+      existing.unshift(booking);
+      localStorage.setItem('hm_bookings', JSON.stringify(existing));
+
+      document.getElementById('bookingForm').reset();
+      const msg = document.getElementById('bookingSuccess');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 5000);
+    });
+
+    function toggleAdmin() {
+      const panel = document.getElementById('adminPanel');
+      if (panel.classList.contains('hidden')) {
+        const pin = prompt('Enter Owner Admin PIN (Default: 1234):');
+        if (pin !== '1234') {
+          if (pin !== null) alert('Incorrect PIN!');
+          return;
+        }
+        renderBookings();
+        panel.classList.remove('hidden');
+      } else {
+        panel.classList.add('hidden');
+      }
+    }
+
+    function renderBookings() {
+      const list = document.getElementById('bookingsList');
+      const bookings = JSON.parse(localStorage.getItem('hm_bookings') || '[]');
+      if (bookings.length === 0) {
+        list.innerHTML = '<p class="text-gray-500 italic">No bookings yet. Submit a test booking on the website to see it here!</p>';
+        return;
+      }
+      list.innerHTML = bookings.map(b => `
+        <div class="border border-gray-200 rounded-xl p-3 bg-gray-50">
+          <div class="flex justify-between font-semibold text-gray-900">
+            <span>${b.name} (${b.city})</span>
+            <span class="text-emerald-700">${b.id}</span>
+          </div>
+          <p class="text-gray-700 mt-1">${b.service} • Date: ${b.date}</p>
+          <p class="text-gray-600 text-xs mt-0.5">Phone: ${b.phone} | Address: ${b.address}</p>
+        </div>
+      `).join('');
+    }
+  </script>
+</body>
+    </html>
+    
