@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeMitra Solutions</title>
+<style>
+:root{--g:#278443;--d:#185b2d;--p:#eff8ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#263329}
+header{background:var(--p);padding:12px 4%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:60px;height:60px}
+.brand h2{margin:0;color:var(--d);font-size:21px}
+.brand small{font-size:11px}
+.header-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+a{color:var(--g)}
+.phone{font-weight:bold;text-decoration:none;color:var(--d)}
+.btn{display:inline-block;background:var(--g);color:white;padding:12px 17px;border:0;border-radius:8px;text-decoration:none;font-weight:bold;cursor:pointer}
+main{max-width:1150px;margin:auto;padding:22px 16px}
+h1,h2,h3{color:var(--d)}
+h1{font-size:30px;margin:0}
+h2{font-size:24px;margin:0 0 14px}
+section{margin:28px 0}
+.sub{color:#647267;margin:5px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.service{border:2px solid transparent;border-radius:12px;overflow:hidden;background:var(--p);text-align:center;cursor:pointer}
+.service.selected{border-color:var(--g)}
+.service img{width:100%;height:145px;object-fit:cover;display:block}
+.service strong{display:block;padding:10px;color:var(--d)}
+.card{border:1px solid #dcebdc;border-radius:12px;padding:16px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-weight:bold;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cbd8cd;border-radius:8px;font-size:15px}
+textarea{min-height:75px}
+.summary{background:var(--p);padding:14px;border-radius:9px;margin:16px 0;line-height:1.8}
+.ba{border:1px solid #dcebdc;border-radius:10px;overflow:hidden}
+.ba h3{background:var(--d);color:white;margin:0;padding:9px;font-size:16px}
+.ba img{width:100%;height:120px;object-fit:cover}
+.pair{display:grid;grid-template-columns:1fr 1fr}
+.labels{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:12px;padding:5px}
+.note{font-size:12px;color:#68766b}
+.contact{background:var(--p);padding:17px;border-radius:10px}
+footer{background:#eaf5e9;text-align:center;padding:24px 12px;margin-top:30px}
+footer a{display:inline-block;margin:7px;color:var(--d);text-decoration:none;font-size:13px}
+footer details{text-align:left;max-width:900px;margin:12px auto;padding:10px;background:white;border-radius:8px}
+footer details p,footer details li{font-size:13px;line-height:1.6}
+@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:1fr}.ba img{height:100px}header{justify-content:center}.header-right{justify-content:center}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="brand">
+  <svg class="logo" viewBox="0 0 100 100">
+   <path d="M8 47L50 12L92 47M20 43V88H80V43" fill="none" stroke="#185b2d" stroke-width="8" stroke-linejoin="round"/>
+   <path d="M42 88V62H59V88" fill="none" stroke="#278443" stroke-width="5"/>
+   <path d="M63 29C76 12 94 23 85 38C79 48 67 43 63 29Z" fill="#278443"/>
+   <path d="M66 39L83 24" stroke="white" stroke-width="2"/>
+   <path d="M29 57L34 52M34 57L29 52M70 59L76 53M76 59L70 53" stroke="#278443" stroke-width="3"/>
+  </svg>
+  <div><h2>HomeMitra Solutions</h2><small>Clean Home • Healthy Family • Better Living</small></div>
+ </div>
+ <div class="header-right">
+  <a class="phone" href="tel:9112437343">9112437343</a>
+  <a class="btn" href="https://wa.me/919112437343">WhatsApp</a>
+ </div>
+</header>
+
+<main>
+<h1>Book Your Cleaning</h1>
+<p class="sub">Professional Cleaning Services in Pune & Mumbai</p>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+ <div class="service selected" data-name="Full Home Cleaning"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="Home"><strong>Full Home Cleaning</strong></div>
+ <div class="service" data-name="Kitchen Cleaning"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600" alt="Kitchen"><strong>Kitchen Cleaning</strong></div>
+ <div class="service" data-name="Bathroom Cleaning"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=600" alt="Bathroom"><strong>Bathroom Cleaning</strong></div>
+ <div class="service" data-name="Sofa Cleaning"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600" alt="Sofa"><strong>Sofa Cleaning</strong></div>
+ <div class="service" data-name="Mattress Cleaning"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Mattress"><strong>Mattress Cleaning</strong></div>
+ <div class="service" data-name="Carpet Cleaning"><img src="https://images.unsplash.com/photo-1600166898405-da9535204843?w=600" alt="Carpet"><strong>Carpet Cleaning</strong></div>
+</div>
+</section>
+
+<form id="booking" class="card">
+<section>
+<h2>Property Details</h2>
+<div class="formgrid">
+<div><label>Property Type</label><select id="property"><option>Residential</option><option>Commercial</option></select></div>
+<div><label>Property Condition</label><select id="condition"><option>Furnished</option><option>Empty</option></select></div>
+<div><label>Home Size</label><select id="size"><option>Chawl</option><option>1 RK</option><option>1 BHK</option><option>2 BHK</option><option>3 BHK</option><option>4 BHK</option><option>5 BHK</option></select></div>
+</div>
+</section>
+<section>
+<h2>Customer Details</h2>
+<div class="formgrid">
+<div><label>Customer Name</label><input id="name" required placeholder="Enter your name"></div>
+<div><label>Mobile Number</label><input id="mobile" required type="tel" pattern="[0-9]{10}" placeholder="10 digit mobile number"></div>
+</div>
+<label>Full Address</label><textarea id="address" required placeholder="Enter complete address"></textarea>
+</section>
+<section>
+<h2>Booking Date & Preferred Time</h2>
+<label>Booking Date</label><input type="date" id="date" required>
+<label>Preferred Time</label>
+<select id="time"><option>9 AM – 12 PM</option><option>12 PM – 3 PM</option><option>3 PM – 6 PM</option></select>
+</section>
+<div class="summary"><h3>Booking Summary</h3><div id="summary">Selected Service: Full Home Cleaning</div><div id="summary2"></div></div>
+<button class="btn" type="submit">Send Booking Inquiry on WhatsApp</button>
+<p class="note">Your booking request will be sent through WhatsApp. Booking is confirmed only after our team contacts you.</p>
+</form>
+
+<section>
+<h2>Before & After</h2>
+<p class="note">Sample reference images only. Not actual HomeMitra customer work. Replace with genuine before-and-after work photos before publishing.</p>
+<div class="grid">
+ <div class="ba"><h3>Full Home Cleaning</h3><div class="pair"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400" alt="Home before sample"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400" alt="Home after sample"></div><div class="labels"><span>Before • Sample</span><span>After • Sample</span></div></div>
+ <div class="ba"><h3>Kitchen Cleaning</h3><div class="pair"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=400" alt="Kitchen before sample"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Kitchen after sample"></div><div class="labels"><span>Before • Sample</span><span>After • Sample</span></div></div>
+ <div class="ba"><h3>Bathroom Cleaning</h3><div class="pair"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=400" alt="Bathroom before sample"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Bathroom after sample"></div><div class="labels"><span>Before • Sample</span><span>After • Sample</span></div></div>
+ <div class="ba"><h3>Sofa Cleaning</h3><div class="pair"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400" alt="Sofa before sample"><img src="https://images.unsplash.com/photo-1550254478-ead40cc54513?w=400" alt="Sofa after sample"></div><div class="labels"><span>Before • Sample</span><span>After • Sample</span></div></div>
+ <div class="ba"><h3>Mattress Cleaning</h3><div class="pair"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400" alt="Mattress before sample"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400" alt="Mattress after sample"></div><div class="labels"><span>Before • Sample</span><span>After • Sample</span></div></div>
+ <div class="ba"><h3>Carpet Cleaning</h3><div class="pair"><img src="https://images.unsplash.com/photo-1600166898405-da9535204843?w=400" alt="Carpet before sample"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400" alt="Carpet after sample"></div><div class="labels"><span>Before • Sample</span><span>After • Sample</span></div></div>
+</div>
+</section>
+
+<section>
+<h2>Customer Reviews</h2>
+<div class="card">Genuine customer reviews will be added here after receiving customer feedback.</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="card">
+<h3>HomeMitra Solutions</h3>
+<p>Service Areas: Pune & Mumbai, Maharashtra</p>
+<p>Phone: <a href="tel:9112437343">9112437343</a></p>
+<p>Email: <a href="mailto:homemitrasolutions@gmail.com">homemitrasolutions@gmail.com</a></p>
+<a class="btn" href="https://wa.me/919112437343">Contact on WhatsApp</a>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>HomeMitra Solutions</strong>
+<p>Clean Home • Healthy Family • Better Living</p>
+<nav>
+<a href="#">Home</a><a href="#services">Our Services</a><a href="#contact">Contact Us</a>
+<a href="#about">About Us</a><a href="#faqs">FAQs</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms & Conditions</a>
+</nav>
+<details id="about"><summary>About Us</summary><p>HomeMitra Solutions offers residential and commercial cleaning services in Pune and Mumbai. Our aim is to provide clean, hygienic and comfortable spaces with a good customer experience.</p></details>
+<details id="faqs"><summary>FAQs</summary>
+<p><b>Where do you provide services?</b> Pune and Mumbai, subject to availability.</p>
+<p><b>Do you clean homes and offices?</b> Yes, residential and commercial cleaning.</p>
+<p><b>How can I book?</b> Submit the website inquiry or contact us by phone or WhatsApp.</p>
+<p><b>Is pest control available?</b> Not currently.</p>
+<p><b>Can I reschedule?</b> Contact us in advance. Changes depend on availability.</p>
+<p><b>How can I raise a complaint?</b> Contact us by phone or email.</p>
+</details>
+<details id="privacy"><summary>Privacy Policy</summary>
+<p>We collect customer name, mobile number, address and cleaning requirements to respond to inquiries, coordinate services and provide support. Relevant booking details may be shared with the assigned service team. We do not sell customer data. We take reasonable steps to protect submitted information. Contact homemitrasolutions@gmail.com for privacy questions.</p>
+</details>
+<details id="terms"><summary>Terms & Conditions</summary>
+<ol>
+<li>A booking request is not confirmed until HomeMitra Solutions confirms it.</li>
+<li>Customers must provide correct contact and property information.</li>
+<li>Services in Pune and Mumbai are subject to availability.</li>
+<li>Availability depends on location and team schedule.</li>
+<li>Customers should select the correct service.</li>
+<li>The work scope will be confirmed before work begins.</li>
+<li>Pricing depends on property size, condition and work scope. Customer approval is required before work.</li>
+<li>Additional work or charges will be disclosed before proceeding.</li>
+<li>Customers must provide reasonable access and necessary facilities.</li>
+<li>Customers should secure valuables and fragile items.</li>
+<li>Customers should inform the team about delicate surfaces or materials.</li>
+<li>Rescheduling requests should be made in advance and are subject to availability.</li>
+<li>Before work begins, a full refund may be provided for an eligible cancellation. After work begins, any refund will be determined according to work performed and communicated to the customer.</li>
+<li>Service concerns can be reported by phone or email.</li>
+<li>Sample photos may not show actual HomeMitra jobs. Customer photos or reviews will be published only with permission.</li>
+<li>Customer information is handled according to our Privacy Policy and relevant booking details may be shared with the assigned team.</li>
+<li>These terms may be updated. Contact us for questions.</li>
+</ol>
+</details>
+<p class="note">© HomeMitra Solutions</p>
+</footer>
+
+<script>
+let selectedService="Full Home Cleaning";
+document.querySelectorAll(".service").forEach(card=>{
+ card.addEventListener("click",()=>{
+  document.querySelectorAll(".service").forEach(c=>c.classList.remove("selected"));
+  card.classList.add("selected");
+  selectedService=card.dataset.name;
+  updateSummary();
+ });
+});
+function val(id){return document.getElementById(id).value}
+function updateSummary(){
+ document.getElementById("summary").textContent="Selected Service: "+selectedService;
+ document.getElementById("summary2").textContent=
+ "Property: "+val("property")+" | "+val("condition")+" | "+val("size")+
+ " | Preferred Time: "+val("time");
+}
+document.querySelectorAll("select,input,textarea").forEach(el=>{
+ el.addEventListener("change",updateSummary);
+ el.addEventListener("input",updateSummary);
+});
+document.getElementById("booking").addEventListener("submit",function(e){
+ e.preventDefault();
+ const message=`HomeMitra Solutions Booking Inquiry
+Service: ${selectedService}
+Property: ${val("property")}
+Condition: ${val("condition")}
+Size: ${val("size")}
+Name: ${val("name")}
+Mobile: ${val("mobile")}
+Address: ${val("address")}
+Date: ${val("date")}
+Preferred Time: ${val("time")}`;
+ window.open("https://wa.me/919112437343?text="+encodeURIComponent(message),"_blank");
+});
+updateSummary();
+</script>
+</body>
+</html>
